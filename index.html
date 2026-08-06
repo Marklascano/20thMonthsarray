@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Monthsary 💌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===================== ENVELOPE INTRO ===================== -->
+    <div id="envelope-screen" aria-label="Open the letter">
+        <div class="ambient-field" id="ambientField" aria-hidden="true"></div>
+        <div class="envelope-wrap">
+            <p class="envelope-hint">tap the seal</p>
+            <div class="envelope" id="envelope">
+                <div class="letter-peek">
+                    <p class="peek-line">for you</p>
+                </div>
+                <div class="flap" id="flap">
+                    <button class="seal" id="sealBtn" aria-label="Open the letter">
+            <span>M</span>
+          </button>
+                </div>
+                <div class="envelope-body"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== MAIN CONTENT ===================== -->
+    <main id="mainContent">
+
+        <!-- HERO -->
+        <header class="hero" id="hero">
+            <div class="hero-inner">
+                <p class="eyebrow reveal">happy</p>
+                <h1 class="hero-title reveal">Monthsary<span class="hero-count" id="monthCount">#1</span></h1>
+                <p class="names reveal" id="namesLine">mark &amp; hanna</p>
+
+                <div class="ticket-stub reveal" id="ticketStub">
+                    <div class="ticket-row">
+                        <span class="ticket-label">since</span>
+                        <span class="ticket-value" id="startDateLabel">—</span>
+                    </div>
+                    <div class="ticket-perforation" aria-hidden="true"></div>
+                    <div class="ticket-row ticket-row--big">
+                        <span class="ticket-days" id="dayCount">0</span>
+                        <span class="ticket-label">days together</span>
+                    </div>
+                </div>
+
+                <a href="#story" class="scroll-cue reveal" aria-label="Scroll down">
+                    <span></span>
+                </a>
+            </div>
+        </header>
+
+        <!-- OUR STORY -->
+        <section class="story" id="story">
+            <p class="section-eyebrow reveal">chapter one</p>
+            <h2 class="section-title reveal">Where Our Story Began</h2>
+            <ol class="timeline" id="timelineList">
+                <!-- populated by JS from CONFIG.milestones -->
+            </ol>
+        </section>
+
+        <!-- MEMORIES -->
+        <section class="gallery" id="gallery">
+            <p class="section-eyebrow reveal">chapter two</p>
+            <h2 class="section-title reveal">Our Memories</h2>
+            <div class="polaroid-grid" id="polaroidGrid">
+                <!-- populated by JS from CONFIG.photos -->
+            </div>
+        </section>
+
+        <!-- LOVE LETTER -->
+        <section class="letter-section" id="letterSection">
+            <p class="section-eyebrow reveal">chapter three</p>
+            <h2 class="section-title reveal">A Letter For You</h2>
+            <div class="letter-paper reveal">
+                <p class="letter-body" id="letterBody"></p>
+                <p class="letter-sign" id="letterSign">— always yours</p>
+            </div>
+        </section>
+
+        <!-- FOOTER / LIVE COUNTER -->
+        <footer class="footer">
+            <p class="footer-label">still counting</p>
+            <div class="live-counter" id="liveCounter" aria-live="polite">
+                <div class="live-unit"><span id="liveDays">0</span><small>days</small></div>
+                <div class="live-unit"><span id="liveHours">00</span><small>hours</small></div>
+                <div class="live-unit"><span id="liveMinutes">00</span><small>minutes</small></div>
+                <div class="live-unit"><span id="liveSeconds">00</span><small>seconds</small></div>
+            </div>
+            <p class="footer-note">made with 🤍 &mdash; your love</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
